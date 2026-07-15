@@ -67,12 +67,17 @@ body {
     background-size: cover;
 }
 
-.site-1 div {
+.site div {
     margin: 0;
     padding: 0;
 }
-.site-1 a {
+.site a {
     display: block;
     height: 100%;
     text-decoration: none;
+}
+
+.site-2 {
+    background-image: url('../images/site_2.png');
+    background-size: cover;
 }
